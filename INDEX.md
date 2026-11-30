@@ -1,17 +1,17 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-11-28T23:55:33Z`
+- **Generated At (UTC):** `2026-11-30T00:22:29Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `11` (`T1_CANONICAL`: 8, `T2_ESTABLISHED`: 1, `T3_SPECULATIVE`: 2, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `11`
+- **Total Nodes:** `17` (`T1_CANONICAL`: 8, `T2_ESTABLISHED`: 1, `T3_SPECULATIVE`: 8, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `17`
 
 ## Macro-Discipline Overview
 
 | Macro | Discipline | Authority | Active Leaves | Verified (`T1`+`T2`) | Total Nodes |
 | :--- | :--- | :--- | ---: | ---: | ---: |
-| `math` | Mathematics | `MSC2020` | 5 | 0 | 0 |
-| `phys` | Physics | `PhySH` | 5 | 2 | 2 |
+| `math` | Mathematics | `MSC2020` | 5 | 0 | 3 |
+| `phys` | Physics | `PhySH` | 5 | 2 | 5 |
 | `cs` | Computer Science | `ACM-CCS` | 5 | 0 | 0 |
 | `eng` | Engineering | `IEEE` | 5 | 0 | 0 |
 | `econ` | Economics | `JEL` | 5 | 0 | 1 |
@@ -22,7 +22,10 @@
 
 ### `math` — Mathematics (MSC2020)
 
-- **`math.algebra`** — Linear, Abstract, and Commutative Algebra (`0` nodes, `0` verified)
+- **`math.algebra`** — Linear, Abstract, and Commutative Algebra (`3` nodes, `0` verified)
+  - `RAL-MATH-58TMXPPBFW` [T3_SPECULATIVE v1]: [Cauchy-Riemann Equations for Complex Linear Maps](vault/math/algebra/RAL-MATH-58TMXPPBFW.md)
+  - `RAL-MATH-GFFYXKBX1M` [T3_SPECULATIVE v1]: [Inverse of a quaternion](vault/math/algebra/RAL-MATH-GFFYXKBX1M.md)
+  - `RAL-MATH-QPWRXY3W5M` [T3_SPECULATIVE v1]: [Amitsur-Levitski Theorem](vault/math/algebra/RAL-MATH-QPWRXY3W5M.md)
 - **`math.analysis`** — Real, Complex, and Functional Analysis (`0` nodes, `0` verified)
 - **`math.discrete-optimization`** — Combinatorics, Graph Theory, and Convex Optimization (`0` nodes, `0` verified)
 - **`math.geometry-topology`** — Differential Geometry and Algebraic Topology (`0` nodes, `0` verified)
@@ -30,7 +33,10 @@
 
 ### `phys` — Physics (PhySH)
 
-- **`phys.classical-continuum`** — Classical Mechanics, Electromagnetism, and Fluid Dynamics (`0` nodes, `0` verified)
+- **`phys.classical-continuum`** — Classical Mechanics, Electromagnetism, and Fluid Dynamics (`3` nodes, `0` verified)
+  - `RAL-PHYS-FVQHQH8TQ7` [T3_SPECULATIVE v1]: [Vector Quantization Loss Functional](vault/phys/classical-continuum/RAL-PHYS-FVQHQH8TQ7.md)
+  - `RAL-PHYS-NHKKYZDDJT` [T3_SPECULATIVE v1]: [Jamming transition scaling](vault/phys/classical-continuum/RAL-PHYS-NHKKYZDDJT.md)
+  - `RAL-PHYS-Q1PBN22X58` [T3_SPECULATIVE v1]: [Risk Functional Definition](vault/phys/classical-continuum/RAL-PHYS-Q1PBN22X58.md)
 - **`phys.condensed-matter`** — Condensed Matter and Many-Body Systems (`0` nodes, `0` verified)
 - **`phys.quantum-mechanics`** — Quantum Mechanics and Quantum Information (`0` nodes, `0` verified)
 - **`phys.relativity-field-theory`** — Relativity, Gravitation, and Field Theory (`2` nodes, `2` verified)
