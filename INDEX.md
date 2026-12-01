@@ -1,22 +1,22 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-11-30T00:22:29Z`
+- **Generated At (UTC):** `2026-12-01T08:51:01Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `17` (`T1_CANONICAL`: 8, `T2_ESTABLISHED`: 1, `T3_SPECULATIVE`: 8, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `17`
+- **Total Nodes:** `25` (`T1_CANONICAL`: 11, `T2_ESTABLISHED`: 2, `T3_SPECULATIVE`: 12, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `25`
 
 ## Macro-Discipline Overview
 
 | Macro | Discipline | Authority | Active Leaves | Verified (`T1`+`T2`) | Total Nodes |
 | :--- | :--- | :--- | ---: | ---: | ---: |
 | `math` | Mathematics | `MSC2020` | 5 | 0 | 3 |
-| `phys` | Physics | `PhySH` | 5 | 2 | 5 |
+| `phys` | Physics | `PhySH` | 5 | 2 | 6 |
 | `cs` | Computer Science | `ACM-CCS` | 5 | 0 | 0 |
 | `eng` | Engineering | `IEEE` | 5 | 0 | 0 |
-| `econ` | Economics | `JEL` | 5 | 0 | 1 |
-| `chem` | Chemistry | `IUPAC` | 5 | 5 | 5 |
-| `bio` | Biology | `MeSH/NCBI` | 5 | 2 | 3 |
+| `econ` | Economics | `JEL` | 5 | 1 | 3 |
+| `chem` | Chemistry | `IUPAC` | 5 | 8 | 8 |
+| `bio` | Biology | `MeSH/NCBI` | 5 | 2 | 5 |
 
 ## Hierarchical Taxonomy Map
 
@@ -42,7 +42,8 @@
 - **`phys.relativity-field-theory`** — Relativity, Gravitation, and Field Theory (`2` nodes, `2` verified)
   - `RAL-PHYS-417CAQ8VAF` [T1_CANONICAL v1]: [Einstein Field Equations](vault/phys/relativity-field-theory/RAL-PHYS-417CAQ8VAF.md)
   - `RAL-PHYS-Y9E96H9QDF` [T1_CANONICAL v1]: [Topological susceptibility in Type IIA supergravity](vault/phys/relativity-field-theory/RAL-PHYS-Y9E96H9QDF.md)
-- **`phys.statistical-mechanics`** — Statistical Mechanics and Thermodynamics (`0` nodes, `0` verified)
+- **`phys.statistical-mechanics`** — Statistical Mechanics and Thermodynamics (`1` nodes, `0` verified)
+  - `RAL-PHYS-KAHXRNZWRN` [T3_SPECULATIVE v1]: [Algebraic Correspondence of Asymptotic Orders](vault/phys/statistical-mechanics/RAL-PHYS-KAHXRNZWRN.md)
 
 ### `cs` — Computer Science (ACM-CCS)
 
@@ -67,7 +68,9 @@
 - **`econ.game-theory-mechanism`** — Game Theory, Mechanism Design, and Information Economics (`0` nodes, `0` verified)
 - **`econ.macroeconomics-dynamics`** — Macroeconomic Dynamics and Stochastic Growth (`1` nodes, `0` verified)
   - `RAL-ECON-C7BJTPX178` [T3_SPECULATIVE v1]: [Exponential Growth Property of Saddle Function](vault/econ/macroeconomics-dynamics/RAL-ECON-C7BJTPX178.md)
-- **`econ.microeconomic-theory`** — Microeconomic Theory, Choice, and General Equilibrium (`0` nodes, `0` verified)
+- **`econ.microeconomic-theory`** — Microeconomic Theory, Choice, and General Equilibrium (`2` nodes, `1` verified)
+  - `RAL-ECON-8J8ZRV84WS` [T2_ESTABLISHED v1]: [Idiosyncratic Volatility-Return Relation in Cryptocurrency Markets](vault/econ/microeconomic-theory/RAL-ECON-8J8ZRV84WS.md)
+  - `RAL-ECON-9PQXFQSB49` [T3_SPECULATIVE v1]: [Weighted Counting of Voting Situations](vault/econ/microeconomic-theory/RAL-ECON-9PQXFQSB49.md)
 
 ### `chem` — Chemistry (IUPAC)
 
@@ -75,7 +78,10 @@
 - **`chem.kinetics-catalysis`** — Chemical Kinetics, Reaction Networks, and Catalysis (`2` nodes, `2` verified)
   - `RAL-CHEM-4RBC80E91Z` [T1_CANONICAL v1]: [Ehrenfest-like Nuclear Propagation](vault/chem/kinetics-catalysis/RAL-CHEM-4RBC80E91Z.md)
   - `RAL-CHEM-P1735BKXKS` [T1_CANONICAL v1]: [Linear Response TD-DFTB Excitation Energies](vault/chem/kinetics-catalysis/RAL-CHEM-P1735BKXKS.md)
-- **`chem.physical-thermodynamics`** — Chemical Thermodynamics and Phase Equilibria (`0` nodes, `0` verified)
+- **`chem.physical-thermodynamics`** — Chemical Thermodynamics and Phase Equilibria (`3` nodes, `3` verified)
+  - `RAL-CHEM-8K6N1V59W6` [T1_CANONICAL v1]: [Thermodynamic relation for the Dirac fluid](vault/chem/physical-thermodynamics/RAL-CHEM-8K6N1V59W6.md)
+  - `RAL-CHEM-GVMEZWERM6` [T1_CANONICAL v1]: [Winfree Coupling Function Model](vault/chem/physical-thermodynamics/RAL-CHEM-GVMEZWERM6.md)
+  - `RAL-CHEM-NJH6E902H9` [T1_CANONICAL v1]: [Definition of Synchronization](vault/chem/physical-thermodynamics/RAL-CHEM-NJH6E902H9.md)
 - **`chem.quantum-molecular`** — Quantum Chemistry and Electronic Structure (`3` nodes, `3` verified)
   - `RAL-CHEM-8NFEJBN44J` [T1_CANONICAL v1]: [Winding number of complex eigenenergies](vault/chem/quantum-molecular/RAL-CHEM-8NFEJBN44J.md)
   - `RAL-CHEM-NNXV1EWGVN` [T1_CANONICAL v1]: [Jacobi's Formula for Matrix Determinant Derivative](vault/chem/quantum-molecular/RAL-CHEM-NNXV1EWGVN.md)
@@ -89,7 +95,9 @@
 - **`bio.epidemiology-ecology`** — Mathematical Epidemiology and Theoretical Ecology (`1` nodes, `0` verified)
   - `RAL-BIO-2V2SXCZ586` [T3_SPECULATIVE v1]: [Amortized Forward KL Divergence Minimization](vault/bio/epidemiology-ecology/RAL-BIO-2V2SXCZ586.md)
 - **`bio.population-genetics`** — Population Genetics and Evolutionary Dynamics (`0` nodes, `0` verified)
-- **`bio.structural-bioinformatics`** — Molecular Evolution, Sequence Analysis, and Structural Modeling (`0` nodes, `0` verified)
+- **`bio.structural-bioinformatics`** — Molecular Evolution, Sequence Analysis, and Structural Modeling (`2` nodes, `0` verified)
+  - `RAL-BIO-01WMYGYJ79` [T3_SPECULATIVE v1]: [Generative Adversarial Networks for Data Augmentation](vault/bio/structural-bioinformatics/RAL-BIO-01WMYGYJ79.md)
+  - `RAL-BIO-RF7RVJC4RM` [T3_SPECULATIVE v1]: [Universal Approximation Theorem](vault/bio/structural-bioinformatics/RAL-BIO-RF7RVJC4RM.md)
 - **`bio.systems-biochemistry`** — Enzyme Kinetics, Metabolic Networks, and Systems Biology (`1` nodes, `1` verified)
   - `RAL-BIO-JBDVKQTZAC` [T1_CANONICAL v1]: [QTT Rank Inclusion Theorem](vault/bio/systems-biochemistry/RAL-BIO-JBDVKQTZAC.md)
 
