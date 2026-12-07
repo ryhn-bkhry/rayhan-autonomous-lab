@@ -1,21 +1,21 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-12-06T00:20:11Z`
+- **Generated At (UTC):** `2026-12-07T00:24:01Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `25` (`T1_CANONICAL`: 11, `T2_ESTABLISHED`: 2, `T3_SPECULATIVE`: 12, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `25`
+- **Total Nodes:** `36` (`T1_CANONICAL`: 15, `T2_ESTABLISHED`: 2, `T3_SPECULATIVE`: 19, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `36`
 
 ## Macro-Discipline Overview
 
 | Macro | Discipline | Authority | Active Leaves | Verified (`T1`+`T2`) | Total Nodes |
 | :--- | :--- | :--- | ---: | ---: | ---: |
 | `math` | Mathematics | `MSC2020` | 5 | 0 | 3 |
-| `phys` | Physics | `PhySH` | 5 | 2 | 6 |
-| `cs` | Computer Science | `ACM-CCS` | 5 | 0 | 0 |
-| `eng` | Engineering | `IEEE` | 5 | 0 | 0 |
+| `phys` | Physics | `PhySH` | 5 | 2 | 8 |
+| `cs` | Computer Science | `ACM-CCS` | 5 | 2 | 2 |
+| `eng` | Engineering | `IEEE` | 5 | 2 | 4 |
 | `econ` | Economics | `JEL` | 5 | 1 | 3 |
-| `chem` | Chemistry | `IUPAC` | 5 | 8 | 8 |
+| `chem` | Chemistry | `IUPAC` | 5 | 8 | 11 |
 | `bio` | Biology | `MeSH/NCBI` | 5 | 2 | 5 |
 
 ## Hierarchical Taxonomy Map
@@ -37,7 +37,9 @@
   - `RAL-PHYS-FVQHQH8TQ7` [T3_SPECULATIVE v1]: [Vector Quantization Loss Functional](vault/phys/classical-continuum/RAL-PHYS-FVQHQH8TQ7.md)
   - `RAL-PHYS-NHKKYZDDJT` [T3_SPECULATIVE v1]: [Jamming transition scaling](vault/phys/classical-continuum/RAL-PHYS-NHKKYZDDJT.md)
   - `RAL-PHYS-Q1PBN22X58` [T3_SPECULATIVE v1]: [Risk Functional Definition](vault/phys/classical-continuum/RAL-PHYS-Q1PBN22X58.md)
-- **`phys.condensed-matter`** — Condensed Matter and Many-Body Systems (`0` nodes, `0` verified)
+- **`phys.condensed-matter`** — Condensed Matter and Many-Body Systems (`2` nodes, `0` verified)
+  - `RAL-PHYS-KV5MBKBS9M` [T3_SPECULATIVE v1]: [Stochastic Gross-Pitaevskii Equation](vault/phys/condensed-matter/RAL-PHYS-KV5MBKBS9M.md)
+  - `RAL-PHYS-VZ338VMC1F` [T3_SPECULATIVE v1]: [Kibble-Zurek Scaling Law](vault/phys/condensed-matter/RAL-PHYS-VZ338VMC1F.md)
 - **`phys.quantum-mechanics`** — Quantum Mechanics and Quantum Information (`0` nodes, `0` verified)
 - **`phys.relativity-field-theory`** — Relativity, Gravitation, and Field Theory (`2` nodes, `2` verified)
   - `RAL-PHYS-417CAQ8VAF` [T1_CANONICAL v1]: [Einstein Field Equations](vault/phys/relativity-field-theory/RAL-PHYS-417CAQ8VAF.md)
@@ -49,7 +51,9 @@
 
 - **`cs.algorithms-complexity`** — Algorithms, Data Structures, and Computational Complexity (`0` nodes, `0` verified)
 - **`cs.distributed-systems`** — Distributed Computing, Consensus, and Fault Tolerance (`0` nodes, `0` verified)
-- **`cs.information-cryptography`** — Information Theory, Coding, and Cryptography (`0` nodes, `0` verified)
+- **`cs.information-cryptography`** — Information Theory, Coding, and Cryptography (`2` nodes, `2` verified)
+  - `RAL-CS-CE0MKGJDJR` [T1_CANONICAL v1]: [Divisibility of Fibonacci Numbers by Primes](vault/cs/information-cryptography/RAL-CS-CE0MKGJDJR.md)
+  - `RAL-CS-YY1DAZHNDG` [T1_CANONICAL v1]: [Strong Divisibility Property of Fibonacci Sequence](vault/cs/information-cryptography/RAL-CS-YY1DAZHNDG.md)
 - **`cs.logic-formal-methods`** — Mathematical Logic, Type Theory, and Formal Verification (`0` nodes, `0` verified)
 - **`cs.machine-learning-theory`** — Statistical Learning Theory and Optimization (`0` nodes, `0` verified)
 
@@ -58,7 +62,11 @@
 - **`eng.circuits-photonics`** — Circuits, Electromagnetics, and Photonics (`0` nodes, `0` verified)
 - **`eng.control-systems`** — Control Theory, Stability, and Dynamical Systems (`0` nodes, `0` verified)
 - **`eng.reliability-networks`** — Queueing, Network Engineering, and Reliability (`0` nodes, `0` verified)
-- **`eng.signal-processing`** — Signal Processing, Filtering, and Spectral Analysis (`0` nodes, `0` verified)
+- **`eng.signal-processing`** — Signal Processing, Filtering, and Spectral Analysis (`4` nodes, `2` verified)
+  - `RAL-ENG-52D9G195DB` [T1_CANONICAL v1]: [Two-Ray Ground Reflection Path Loss](vault/eng/signal-processing/RAL-ENG-52D9G195DB.md)
+  - `RAL-ENG-NF17V4TKAE` [T1_CANONICAL v1]: [Wireless Communications Through Reconfigurable Intelligent Surfaces](vault/eng/signal-processing/RAL-ENG-NF17V4TKAE.md)
+  - `RAL-ENG-7AAWPZ251H` [T3_SPECULATIVE v1]: [Narrowband Approximation of Convolutional Signal Propagation](vault/eng/signal-processing/RAL-ENG-7AAWPZ251H.md)
+  - `RAL-ENG-ATS2BWQ6ER` [T3_SPECULATIVE v1]: [Recursive Estimation of Time-Varying Spatial Covariance Matrices](vault/eng/signal-processing/RAL-ENG-ATS2BWQ6ER.md)
 - **`eng.solid-fluid-mechanics`** — Continuum, Structural, and Transport Mechanics (`0` nodes, `0` verified)
 
 ### `econ` — Economics (JEL)
@@ -74,7 +82,10 @@
 
 ### `chem` — Chemistry (IUPAC)
 
-- **`chem.electrochemistry`** — Electrochemistry and Transport in Electrolytes (`0` nodes, `0` verified)
+- **`chem.electrochemistry`** — Electrochemistry and Transport in Electrolytes (`3` nodes, `0` verified)
+  - `RAL-CHEM-5PXJM5N2FP` [T3_SPECULATIVE v1]: [Freeze Out Escape Probability](vault/chem/electrochemistry/RAL-CHEM-5PXJM5N2FP.md)
+  - `RAL-CHEM-9AAP5CTBB4` [T3_SPECULATIVE v1]: [Singular Value Bounds for AP Transport Schemes](vault/chem/electrochemistry/RAL-CHEM-9AAP5CTBB4.md)
+  - `RAL-CHEM-FZ588M99TV` [T3_SPECULATIVE v1]: [Complexity of AP Scheme for Multiscale Transport](vault/chem/electrochemistry/RAL-CHEM-FZ588M99TV.md)
 - **`chem.kinetics-catalysis`** — Chemical Kinetics, Reaction Networks, and Catalysis (`2` nodes, `2` verified)
   - `RAL-CHEM-4RBC80E91Z` [T1_CANONICAL v1]: [Ehrenfest-like Nuclear Propagation](vault/chem/kinetics-catalysis/RAL-CHEM-4RBC80E91Z.md)
   - `RAL-CHEM-P1735BKXKS` [T1_CANONICAL v1]: [Linear Response TD-DFTB Excitation Energies](vault/chem/kinetics-catalysis/RAL-CHEM-P1735BKXKS.md)
