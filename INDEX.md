@@ -1,22 +1,22 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-12-12T09:50:13Z`
+- **Generated At (UTC):** `2026-12-13T07:43:46Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `36` (`T1_CANONICAL`: 15, `T2_ESTABLISHED`: 2, `T3_SPECULATIVE`: 19, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `36`
+- **Total Nodes:** `38` (`T1_CANONICAL`: 16, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 19, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `38`
 
 ## Macro-Discipline Overview
 
 | Macro | Discipline | Authority | Active Leaves | Verified (`T1`+`T2`) | Total Nodes |
 | :--- | :--- | :--- | ---: | ---: | ---: |
-| `math` | Mathematics | `MSC2020` | 5 | 0 | 3 |
+| `math` | Mathematics | `MSC2020` | 5 | 1 | 4 |
 | `phys` | Physics | `PhySH` | 5 | 2 | 8 |
 | `cs` | Computer Science | `ACM-CCS` | 5 | 2 | 2 |
 | `eng` | Engineering | `IEEE` | 5 | 2 | 4 |
 | `econ` | Economics | `JEL` | 5 | 1 | 3 |
 | `chem` | Chemistry | `IUPAC` | 5 | 8 | 11 |
-| `bio` | Biology | `MeSH/NCBI` | 5 | 2 | 5 |
+| `bio` | Biology | `MeSH/NCBI` | 5 | 3 | 6 |
 
 ## Hierarchical Taxonomy Map
 
@@ -28,7 +28,8 @@
   - `RAL-MATH-QPWRXY3W5M` [T3_SPECULATIVE v1]: [Amitsur-Levitski Theorem](vault/math/algebra/RAL-MATH-QPWRXY3W5M.md)
 - **`math.analysis`** — Real, Complex, and Functional Analysis (`0` nodes, `0` verified)
 - **`math.discrete-optimization`** — Combinatorics, Graph Theory, and Convex Optimization (`0` nodes, `0` verified)
-- **`math.geometry-topology`** — Differential Geometry and Algebraic Topology (`0` nodes, `0` verified)
+- **`math.geometry-topology`** — Differential Geometry and Algebraic Topology (`1` nodes, `1` verified)
+  - `RAL-MATH-WQ7YEFS0SH` [T1_CANONICAL v1]: [Phase-shift synchrony condition](vault/math/geometry-topology/RAL-MATH-WQ7YEFS0SH.md)
 - **`math.probability-statistics`** — Probability Theory and Mathematical Statistics (`0` nodes, `0` verified)
 
 ### `phys` — Physics (PhySH)
@@ -105,7 +106,8 @@
   - `RAL-BIO-CN9Y95AS2P` [T2_ESTABLISHED v1]: [Ricciardi Population Transfer Function](vault/bio/biophysics-neuroscience/RAL-BIO-CN9Y95AS2P.md)
 - **`bio.epidemiology-ecology`** — Mathematical Epidemiology and Theoretical Ecology (`1` nodes, `0` verified)
   - `RAL-BIO-2V2SXCZ586` [T3_SPECULATIVE v1]: [Amortized Forward KL Divergence Minimization](vault/bio/epidemiology-ecology/RAL-BIO-2V2SXCZ586.md)
-- **`bio.population-genetics`** — Population Genetics and Evolutionary Dynamics (`0` nodes, `0` verified)
+- **`bio.population-genetics`** — Population Genetics and Evolutionary Dynamics (`1` nodes, `1` verified)
+  - `RAL-BIO-S34MMJE9YW` [T2_ESTABLISHED v1]: [Variational Free Energy Decomposition](vault/bio/population-genetics/RAL-BIO-S34MMJE9YW.md)
 - **`bio.structural-bioinformatics`** — Molecular Evolution, Sequence Analysis, and Structural Modeling (`2` nodes, `0` verified)
   - `RAL-BIO-01WMYGYJ79` [T3_SPECULATIVE v1]: [Generative Adversarial Networks for Data Augmentation](vault/bio/structural-bioinformatics/RAL-BIO-01WMYGYJ79.md)
   - `RAL-BIO-RF7RVJC4RM` [T3_SPECULATIVE v1]: [Universal Approximation Theorem](vault/bio/structural-bioinformatics/RAL-BIO-RF7RVJC4RM.md)
