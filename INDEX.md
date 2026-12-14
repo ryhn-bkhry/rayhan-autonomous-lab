@@ -1,10 +1,10 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-12-13T07:43:46Z`
+- **Generated At (UTC):** `2026-12-14T08:02:17Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `38` (`T1_CANONICAL`: 16, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 19, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `38`
+- **Total Nodes:** `39` (`T1_CANONICAL`: 16, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 20, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `39`
 
 ## Macro-Discipline Overview
 
@@ -13,7 +13,7 @@
 | `math` | Mathematics | `MSC2020` | 5 | 1 | 4 |
 | `phys` | Physics | `PhySH` | 5 | 2 | 8 |
 | `cs` | Computer Science | `ACM-CCS` | 5 | 2 | 2 |
-| `eng` | Engineering | `IEEE` | 5 | 2 | 4 |
+| `eng` | Engineering | `IEEE` | 5 | 2 | 5 |
 | `econ` | Economics | `JEL` | 5 | 1 | 3 |
 | `chem` | Chemistry | `IUPAC` | 5 | 8 | 11 |
 | `bio` | Biology | `MeSH/NCBI` | 5 | 3 | 6 |
@@ -68,7 +68,8 @@
   - `RAL-ENG-NF17V4TKAE` [T1_CANONICAL v1]: [Wireless Communications Through Reconfigurable Intelligent Surfaces](vault/eng/signal-processing/RAL-ENG-NF17V4TKAE.md)
   - `RAL-ENG-7AAWPZ251H` [T3_SPECULATIVE v1]: [Narrowband Approximation of Convolutional Signal Propagation](vault/eng/signal-processing/RAL-ENG-7AAWPZ251H.md)
   - `RAL-ENG-ATS2BWQ6ER` [T3_SPECULATIVE v1]: [Recursive Estimation of Time-Varying Spatial Covariance Matrices](vault/eng/signal-processing/RAL-ENG-ATS2BWQ6ER.md)
-- **`eng.solid-fluid-mechanics`** — Continuum, Structural, and Transport Mechanics (`0` nodes, `0` verified)
+- **`eng.solid-fluid-mechanics`** — Continuum, Structural, and Transport Mechanics (`1` nodes, `0` verified)
+  - `RAL-ENG-V86XPVMSC4` [T3_SPECULATIVE v1]: [Asymptotic properties of bound states in finite volume](vault/eng/solid-fluid-mechanics/RAL-ENG-V86XPVMSC4.md)
 
 ### `econ` — Economics (JEL)
 

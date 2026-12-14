@@ -5,15 +5,15 @@
 
 ## Live Vault Snapshot
 - schema_version: 2.1
-- updated_at_utc: 2026-12-13T07:43:46Z
+- updated_at_utc: 2026-12-14T08:02:17Z
 - model_capability_epoch: 1
-- total_nodes: 38
+- total_nodes: 39
 - T1_CANONICAL: 16
 - T2_ESTABLISHED: 3
-- T3_SPECULATIVE: 19
+- T3_SPECULATIVE: 20
 - T4_FALSIFIED: 0
 - total_edges: 0
-- total_sources: 38
+- total_sources: 39
 
 ## Dual-Storage Topology
 - Distilled Gold (this Git repository): canonical Markdown + LaTeX + verified Python kernels + sharded NDJSON ledgers (`vault/`, `graph/`, `ledger/`, `metrics/`). Open-Access licenses only.
