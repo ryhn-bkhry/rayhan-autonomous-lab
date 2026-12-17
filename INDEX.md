@@ -1,10 +1,10 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-12-17T00:12:00Z`
+- **Generated At (UTC):** `2026-12-17T22:12:02Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `45` (`T1_CANONICAL`: 21, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 21, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `45`
+- **Total Nodes:** `47` (`T1_CANONICAL`: 23, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 21, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `47`
 
 ## Macro-Discipline Overview
 
@@ -13,7 +13,7 @@
 | `math` | Mathematics | `MSC2020` | 5 | 3 | 6 |
 | `phys` | Physics | `PhySH` | 5 | 2 | 8 |
 | `cs` | Computer Science | `ACM-CCS` | 5 | 2 | 2 |
-| `eng` | Engineering | `IEEE` | 5 | 5 | 8 |
+| `eng` | Engineering | `IEEE` | 5 | 7 | 10 |
 | `econ` | Economics | `JEL` | 5 | 1 | 4 |
 | `chem` | Chemistry | `IUPAC` | 5 | 8 | 11 |
 | `bio` | Biology | `MeSH/NCBI` | 5 | 3 | 6 |
@@ -62,7 +62,9 @@
 
 ### `eng` — Engineering (IEEE)
 
-- **`eng.circuits-photonics`** — Circuits, Electromagnetics, and Photonics (`0` nodes, `0` verified)
+- **`eng.circuits-photonics`** — Circuits, Electromagnetics, and Photonics (`2` nodes, `2` verified)
+  - `RAL-ENG-D8BDMQZ4C8` [T1_CANONICAL v1]: [Exceptional point eigenvalue coalescence](vault/eng/circuits-photonics/RAL-ENG-D8BDMQZ4C8.md)
+  - `RAL-ENG-MQXN5XWNC3` [T1_CANONICAL v1]: [Non-Hermitian Spectral Sensitivity](vault/eng/circuits-photonics/RAL-ENG-MQXN5XWNC3.md)
 - **`eng.control-systems`** — Control Theory, Stability, and Dynamical Systems (`0` nodes, `0` verified)
 - **`eng.reliability-networks`** — Queueing, Network Engineering, and Reliability (`3` nodes, `3` verified)
   - `RAL-ENG-2EMMHA2SB7` [T1_CANONICAL v1]: [Metric Properties of VI and tB](vault/eng/reliability-networks/RAL-ENG-2EMMHA2SB7.md)
