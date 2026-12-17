@@ -1,20 +1,20 @@
 # Rayhan's Autonomous Lab (RAL) — Canonical Vault Index
 
 - **Schema Version:** `2.1`
-- **Generated At (UTC):** `2026-12-16T08:43:19Z`
+- **Generated At (UTC):** `2026-12-17T00:12:00Z`
 - **Model Capability Epoch:** `1`
-- **Total Nodes:** `39` (`T1_CANONICAL`: 16, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 20, `T4_FALSIFIED`: 0)
-- **Graph Edges:** `0` | **Ingested Sources:** `39`
+- **Total Nodes:** `45` (`T1_CANONICAL`: 21, `T2_ESTABLISHED`: 3, `T3_SPECULATIVE`: 21, `T4_FALSIFIED`: 0)
+- **Graph Edges:** `0` | **Ingested Sources:** `45`
 
 ## Macro-Discipline Overview
 
 | Macro | Discipline | Authority | Active Leaves | Verified (`T1`+`T2`) | Total Nodes |
 | :--- | :--- | :--- | ---: | ---: | ---: |
-| `math` | Mathematics | `MSC2020` | 5 | 1 | 4 |
+| `math` | Mathematics | `MSC2020` | 5 | 3 | 6 |
 | `phys` | Physics | `PhySH` | 5 | 2 | 8 |
 | `cs` | Computer Science | `ACM-CCS` | 5 | 2 | 2 |
-| `eng` | Engineering | `IEEE` | 5 | 2 | 5 |
-| `econ` | Economics | `JEL` | 5 | 1 | 3 |
+| `eng` | Engineering | `IEEE` | 5 | 5 | 8 |
+| `econ` | Economics | `JEL` | 5 | 1 | 4 |
 | `chem` | Chemistry | `IUPAC` | 5 | 8 | 11 |
 | `bio` | Biology | `MeSH/NCBI` | 5 | 3 | 6 |
 
@@ -27,7 +27,9 @@
   - `RAL-MATH-GFFYXKBX1M` [T3_SPECULATIVE v1]: [Inverse of a quaternion](vault/math/algebra/RAL-MATH-GFFYXKBX1M.md)
   - `RAL-MATH-QPWRXY3W5M` [T3_SPECULATIVE v1]: [Amitsur-Levitski Theorem](vault/math/algebra/RAL-MATH-QPWRXY3W5M.md)
 - **`math.analysis`** — Real, Complex, and Functional Analysis (`0` nodes, `0` verified)
-- **`math.discrete-optimization`** — Combinatorics, Graph Theory, and Convex Optimization (`0` nodes, `0` verified)
+- **`math.discrete-optimization`** — Combinatorics, Graph Theory, and Convex Optimization (`2` nodes, `2` verified)
+  - `RAL-MATH-A0D5WBD3FM` [T1_CANONICAL v1]: [Catalan Number Formula](vault/math/discrete-optimization/RAL-MATH-A0D5WBD3FM.md)
+  - `RAL-MATH-WVGY77BQ3M` [T1_CANONICAL v1]: [Catalan Number Recurrence](vault/math/discrete-optimization/RAL-MATH-WVGY77BQ3M.md)
 - **`math.geometry-topology`** — Differential Geometry and Algebraic Topology (`1` nodes, `1` verified)
   - `RAL-MATH-WQ7YEFS0SH` [T1_CANONICAL v1]: [Phase-shift synchrony condition](vault/math/geometry-topology/RAL-MATH-WQ7YEFS0SH.md)
 - **`math.probability-statistics`** — Probability Theory and Mathematical Statistics (`0` nodes, `0` verified)
@@ -62,7 +64,10 @@
 
 - **`eng.circuits-photonics`** — Circuits, Electromagnetics, and Photonics (`0` nodes, `0` verified)
 - **`eng.control-systems`** — Control Theory, Stability, and Dynamical Systems (`0` nodes, `0` verified)
-- **`eng.reliability-networks`** — Queueing, Network Engineering, and Reliability (`0` nodes, `0` verified)
+- **`eng.reliability-networks`** — Queueing, Network Engineering, and Reliability (`3` nodes, `3` verified)
+  - `RAL-ENG-2EMMHA2SB7` [T1_CANONICAL v1]: [Metric Properties of VI and tB](vault/eng/reliability-networks/RAL-ENG-2EMMHA2SB7.md)
+  - `RAL-ENG-D1CK1PNBXC` [T1_CANONICAL v1]: [Linear Equivalence of Binder Loss and Rand Index](vault/eng/reliability-networks/RAL-ENG-D1CK1PNBXC.md)
+  - `RAL-ENG-MZ4JRW5AW3` [T1_CANONICAL v1]: [Vertical Alignment Property for Partition Metrics](vault/eng/reliability-networks/RAL-ENG-MZ4JRW5AW3.md)
 - **`eng.signal-processing`** — Signal Processing, Filtering, and Spectral Analysis (`4` nodes, `2` verified)
   - `RAL-ENG-52D9G195DB` [T1_CANONICAL v1]: [Two-Ray Ground Reflection Path Loss](vault/eng/signal-processing/RAL-ENG-52D9G195DB.md)
   - `RAL-ENG-NF17V4TKAE` [T1_CANONICAL v1]: [Wireless Communications Through Reconfigurable Intelligent Surfaces](vault/eng/signal-processing/RAL-ENG-NF17V4TKAE.md)
@@ -73,7 +78,8 @@
 
 ### `econ` — Economics (JEL)
 
-- **`econ.econometrics`** — Econometric Theory, Causal Inference, and Time Series (`0` nodes, `0` verified)
+- **`econ.econometrics`** — Econometric Theory, Causal Inference, and Time Series (`1` nodes, `0` verified)
+  - `RAL-ECON-PSWJAZX35B` [T3_SPECULATIVE v1]: [Continuous Ranked Probability Score Definition](vault/econ/econometrics/RAL-ECON-PSWJAZX35B.md)
 - **`econ.financial-economics`** — Asset Pricing, Market Microstructure, and Risk Theory (`0` nodes, `0` verified)
 - **`econ.game-theory-mechanism`** — Game Theory, Mechanism Design, and Information Economics (`0` nodes, `0` verified)
 - **`econ.macroeconomics-dynamics`** — Macroeconomic Dynamics and Stochastic Growth (`1` nodes, `0` verified)
